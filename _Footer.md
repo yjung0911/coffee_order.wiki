@@ -7,11 +7,15 @@
 * Plus button to add an line to input: 1st line is always described on the page 
 * Ascending Numerical Order  
 * Price: only number can be written 
-* A blank place to put an e-mail 
-* Submit button: once you click this button, the order list will be sent to assigned e-mail address
+* Submit button: once you click this button, the order list will be sent to executor's e-mail address
+* Link to the second page
+* A blank place to put an submitted date
+* A blank place to collect the order list and execute the ordering (aka,executor)
+* A blank place to put an e-mail of the executor
 
 ## 1-2)second page to view an order history
+* Summery of submitted orders (Date,Total number of people who ordered)
+* Details of each orders: click the summery of order
 
 # 2.Schedules 
--Not sure..but probably before November
--Need an help from
+Not sure..but probably before November(?): need to discuss with my friend to figure it out
