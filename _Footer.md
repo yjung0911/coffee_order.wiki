@@ -12,6 +12,6 @@
 
 ## 1-2)second page to view an order history
 
-#2.Schedules 
+# 2.Schedules 
 -Not sure..but probably before November
 -Need an help from
