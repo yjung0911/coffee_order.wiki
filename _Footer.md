@@ -1,4 +1,4 @@
-# 1. What kinds of input I need to have for 
+# 1. What kinds of input I need to have for group coffee order 
 ## 1-1) first page to get an information regarding the order
 * Name of a person who orders: Only text can be input 
 * Types of Coffee:Maybe drop-down box to select 
